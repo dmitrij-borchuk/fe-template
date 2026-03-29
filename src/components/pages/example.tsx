@@ -1,12 +1,10 @@
-import { useState } from 'react';
+import { CounterButton } from '@/organisms/CounterButton';
 import reactLogo from './../../assets/react.svg';
 import viteLogo from './../../assets/vite.svg';
 import heroImg from './../../assets/hero.png';
 import './App.css';
 
 export function Example() {
-  const [count, setCount] = useState(0);
-
   return (
     <>
       <section id="center">
@@ -21,9 +19,7 @@ export function Example() {
             Edit <code>src/App.tsx</code> and save to test <code>HMR</code>
           </p>
         </div>
-        <button className="counter" onClick={() => setCount((count) => count + 1)}>
-          Count is {count}
-        </button>
+        <CounterButton />
       </section>
 
       <div className="ticks"></div>
