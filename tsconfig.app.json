@@ -7,14 +7,14 @@
     "module": "ESNext",
     "types": ["vite/client"],
     "skipLibCheck": true,
-    "baseUrl": ".",
     "paths": {
-      "@/*": ["src/*"],
-      "@/atoms/*": ["src/components/atoms/*"],
-      "@/molecules/*": ["src/components/molecules/*"],
-      "@/organisms/*": ["src/components/organisms/*"],
-      "@/templates/*": ["src/components/templates/*"],
-      "@/pages/*": ["src/components/pages/*"],
+      "@/*": ["./src/*"],
+      "@/libs/*": ["./src/libs/*"],
+      "@/atoms/*": ["./src/components/atoms/*"],
+      "@/molecules/*": ["./src/components/molecules/*"],
+      "@/organisms/*": ["./src/components/organisms/*"],
+      "@/templates/*": ["./src/components/templates/*"],
+      "@/pages/*": ["./src/components/pages/*"],
     },
 
     /* Bundler mode */
